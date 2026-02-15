@@ -1,0 +1,61 @@
+.spotifyLogo {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding-top: 55px;
+  padding-left: 35px;
+  cursor: pointer;
+}
+.paragraphContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 111px;
+}
+
+.containerLogo {
+  display: flex;
+
+  border: 3px solid rgba(30, 215, 96, 1);
+  border-radius: 65px;
+  width: max-content;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 31px;
+}
+
+.Logo {
+  padding: 18px;
+  cursor: pointer;
+  transition: 0.3s ease-out;
+  filter: brightness(1);
+}
+
+.Logo:hover {
+  fill: rgba(17, 129, 241, 1);
+  transform: translateY(-6px);
+}
+
+.paragraph {
+  color: rgba(30, 215, 96, 1);
+  font-family: Rubik;
+  font-size: 32px;
+  font-style: bold;
+  font-weight: 700;
+}
+.paragraphHeader {
+  color: rgba(30, 215, 96, 1);
+  font-style: Rubik;
+  font-weight: 700;
+  font-size: 64px;
+  font-style: bold;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
